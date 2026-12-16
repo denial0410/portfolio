@@ -29,7 +29,7 @@
 - Projects 이미지: 이번 학기 수업 실습 결과물을 직접 캡처 (프로필 카드, 쇼핑몰 메인, 회원가입 폼)
 
 4. 배포 주소
-- 해당 없음
+https://denial0410.github.io/portfolio/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
